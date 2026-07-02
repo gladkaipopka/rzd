@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>РЖД - Дом, где тепло</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* ОБЩИЙ СТИЛЬ */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f7fc;
+            color: #1a2b4c;
+        }
+
+        /* ШАПКА */
+        header {
+            background-color: #0a2f5e;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo h1 {
+            font-size: 28px;
+        }
+        .logo p {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 18px;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #f7c948;
+            color: #0a2f5e;
+        }
+
+        /* ГЛАВНЫЙ ЭКРАН */
+        .banner {
+            background: linear-gradient(135deg, #0a2f5e, #1e5a99);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .banner h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        .banner p {
+            font-size: 22px;
+            margin-bottom: 25px;
+        }
+        .banner button {
+            background-color: #f7c948;
+            color: #0a2f5e;
+            border: none;
+            padding: 15px 40px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .banner button:hover {
+            background-color: white;
+            transform: scale(1.05);
+        }
+
+        /* РАЗДЕЛЫ ОБЩИЕ */
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 36px;
+            color: #0a2f5e;
+            margin-bottom: 30px;
+        }
+
+        /* РАЗДЕЛ "О НАС" */
+        .about p {
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* КАРТОЧКИ УСЛУГ */
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            width: 280px;
+            transition: 0.3s;
+            border-bottom: 5px solid #f7c948;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #0a2f5e;
+            font-size: 20px;
+        }
+
+        .card p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* КНОПКА ПОДРОБНЕЕ В КАРТОЧКАХ */
+        .card-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 25px;
+            background-color: #0a2f5e;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .card-button:hover {
+            background-color: #f7c948;
+            color: #0a2f5e;
+            transform: scale(1.05);
+        }
+
+        /* КОНТАКТЫ */
+        .contacts {
+            background-color: #e3edf7;
+            border-radius: 30px;
+            padding: 60px 20px;
+            margin-bottom: 30px;
+        }
+        .contacts p {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+
+        /* ПОДВАЛ */
+        footer {
+            background-color: #0a2f5e;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+        }
+
+        /* АДАПТИВНОСТЬ */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+                padding: 20px;
+            }
+            nav a {
+                margin: 10px 15px;
+                display: inline-block;
+            }
+            .banner h1 {
+                font-size: 32px;
+            }
+            .banner p {
+                font-size: 18px;
+            }
+            .card {
+                width: 100%;
+                max-width: 350px;
+            }
+            section {
+                padding: 40px 15px;
+            }
+            h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ШАПКА САЙТА -->
+    <header>
+        <div class="logo">
+            <h1>РЖД</h1>
+            <p>Российские железные дороги: Надежная связь городов и людей</p>
+        </div>
+        <nav>
+            <a href="#about">О нас</a>
+            <a href="#services">Услуги</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="banner">
+        <h1>Безопасные переезды</h1>
+        <p>Комфорт и скорость по всей стране</p>
+        <button onclick="window.location.href='#about'">Узнать больше</button>
+    </section>
+
+    <!-- РАЗДЕЛ "О НАС" -->
+    <section id="about" class="about">
+        <h2>О компании</h2>
+        <p>Российские железные дороги — это не просто рельсы. Это судьбы, города и надёжность. Мы работаем для вас каждый день. Крупнейшая железнодорожная компания России. Соединяет 11 часовых поясов, перевозит миллионы пассажиров и тонны грузов, развивает технологии и строит современные магистрали. Компания была основана в 2003 году в результате реформы железнодорожной отрасли России и сегодня является национальным лидером в сфере пассажирских и грузовых перевозок. Миссия РЖД — сделать железнодорожные перевозки быстрыми, удобными и доступными для каждого жителя России, сохраняя высокие стандарты безопасности и заботясь об окружающей среде. Ключевые ценности компании — надёжность, комфорт, безопасность и уважение к пассажирам.</p>
+    </section>
+
+    <!-- РАЗДЕЛ "УСЛУГИ" -->
+    <section id="services" class="services">
+        <h2>ПЛАНИРУЙТЕ ПОЕЗДКУ</h2>
+        <div class="cards">
+            <div class="card">
+                <h3> Расписание и маршруты</h3>
+                <p>Узнайте, когда уходит ближайший поезд и во сколько вы приедете. Наш поиск покажет все варианты: от «Сапсана» до электрички - с указанием времени в пути, платформы и наличия мест.</p>
+                <!-- Ссылка на сайт с расписанием маршрутов поездов -->
+                <a href="https://yabs.yandex.ru/count/WpyejI_zOoVX2Lcr0uqP04Ekhyn3D3q1Sm9Ll642UlDFIysBW7U9W0vzFfSxUxRVkVE6Er-_u_M6Ermbf1pv_Nm-RPwg45AE54yKzXI4ZGB4YQIZ73QFKj9H3fwga8mSjlNeXXAFKf0GK0wdRKTj7C-ZpgdK2Pq-fxdDKnMYHdEfD8z6fL6eyybJ5QAHWyS63IakTUQuKyfJ5GhASPH4HQhYGFgX9YNn50KL2L6Hb8wIg4XWoYO6GPnCHPbIAfjf9UYy4c3GSGIYKbQ05eXAjm0j41Lk0LeWAcG5Q86eZ1MW1TBwKO0MI2kh02sGbey2j41QM0LeWRIk2j02QLaLeFsPpEPyJJ09Dm9XWEdDwT9BeE0fyLQ9JK3A-CG2TGpmPT7ZKz_IPorZY8ODjMtfrCwbpsaEbKQVTcxNKnmAXKBnQ8vFfyzSQhF0mNeyAyUfEab99gqRxyxZJmOAi9pFDqmsNWjR96rs7mYu0Hp01gxTzlV4YFVFHvLMmzxqgvAbrR35e0lWBU5aH00kFLLJzcLiMhCQiGCxz5slqUauC2FUG2rPJMYuR5126Xie4LGR3iC7qcf82E0BI2ihWAq3kfMso5cLcbdK1RDl0ZznmYGsr-NAmjP48xE8IvAHCGixQB8AvPihO0hc1A9aAMmz1HrcGlcP9Hj3RkfOC9DMrsF4T8nEmvWrt5QXkmevccbDJDTlJHK3LqqzEkxR_5hO8jdaMjWYsTpzRsG02l67_U9Mu0TdQFJnlp3Rmk-5sHP-RemKihzB46JlQt649FbP7259cEO0i8JCSW1OGkPurtLTfyqLbcIl_Ao7MdfVVf7qehS-Qiy7dMLw-RBtQc4Iy-I_OsKF_PZsu0I4G842z5ySBv4khEzOAB_ZHwhImbX89enU-oUtnAIK-QptkYzp8NV1gjt7un7Dp9LAfJ845J6yTeoEWUcc_ES6Eb1h6Bb28oJyDNwCEtTd7aSKm2PEP50SSmb4n7C8o8XOC0HOM7cvKtbWVouLJJT8oBGa7Y3DXZVAAMWNRpk1WAWrUBeHpt1hmIJvhhInfvq-hmhAppIm4OXsWLUsl2gnCPu8py6pw2crnOzRYjfSD7J2oemyqW80~2?etext=2202.OTyXhdEstHtixQHVO2L1NWelkLj54Y7dxQVggHPyOM3pCcKp5gjt90sybWBnCz0lyCypa-ZUJf9C5lj28XKg9EJBDgVik71wOJAttGPl625MfthRBstm00M6ooiTmRgMym_1lmC-1wtmjNd64rHwd3ZjZ3d6dGxzY2Vmd3d2dWE.30baad9e6506bff0fab621e69160811c7d9e83a1&from=yandex.ru%3Bsearch%26%23x2F%3B%3Bweb%3B%3B0%3B&q=где+можно+узнать+расписание+маршрутов+поездов+сайт&baobab_event_id=mr3h4rs20&ctime=1782994907811" class="card-button" target="_blank">Подробнее →</a>
+            </div>
+            <div class="card">
+                <h3> Покупка билетов</h3>
+                <p>Начните своё путешествие с лёгкостью. Удобные места, понятные цены и мгновенное подтверждение — всё, чтобы вы просто ждали поездку с радостью.</p>
+                <a href="https://yabs.yandex.ru/count/WgSejI_zOoVX2Lc10iqK0FFcbBxMIX0f905p4zFrMrF5m5K2LRnX0dhpJsij2W7l1GHqwFEvtDcp_SwTx_hQ-VeThpVSuI8f_LoHNbIBg4X0FqjAIqe_IZIGY9QKbfH6sB01fcnY40IH2IoBqfj8Wd81a1c3ZgC9H3u-FZu-9K1KoWhG0b7f5g05ei8jG0j4XQm0BH2LiGAqG5e_2j02QMKLe0NIyb605aWBgm0jaDPL0LeWBQi2j3-JsPolYKSbH2WmzOPokjSdkosB7f_wbZvh6KCqd4-eKte_x_jfur3dz2cLslLJweH6ftRkX4wdprngiy31UZmhnwawIKachHkl60aF85AHdiytJ3PU2riaRNOV2BW17C06RWraKCg8zyz7bLR3tlIhagNLiCMW2-1jSWNWqbCrvG1qCROQCHq7PiGRg2Mh2GsN3Kf8OmCbWch3OVX0MWq90Nm1QMK5iEt1Qhs-2Vp42PFON9Sh2riJLwuKq2806IqixA39AfHlhe0fc9iyz2XiFGKTPa8PEXT3RkfOC1CJrYb6JCVeD8mPvdjRWVWWGCz4KXFJzLjJnS1LKu-E-pQ_5hP8DhaMjaWsT_yRwSI_kX-MmJOfyi7Bit3vV_qObknx_HYMx7FztX7ltsTy2FRusiz3n_lPpqF7Ovfjb0WoopPA19dZNTTrdJR7HEduWIG4Cxs7OAQtFchF1vtrKxxiWLpfQFDahyPenkZ7j0U7GDib7VtNAWOSb1G33afwhVUUpuHTVDPxtUkfRMLvkIAaJl68PkPAfL8PWeeCekmO7SEIIVddEX3Vo63UwmaJ_5Xk2SmYCva3MPGpB2oHmeeUiD-owkqcC5mXeBmVWNc1GePxzRfhAJqVo_P2vShSsYBofgrdYoRCc3etXPK1Tq86~2?etext=2202.9tcgKY49c6OnG_CnRuC8tKsLxOlcP_IwmbiWZojlQUh2ZWViZXdub3pyb2t3ZWNv.a9fb9e43440d594d5c081ce087874ecd579cde9e&from=yandex.ru%3Bsearch%26%23x2F%3B%3Bweb%3B%3B0%3B&q=туту+ру&baobab_event_id=mr3h8qf7no&ctime=1782995092675" class="card-button" target="_blank">Подробнее →</a>
+            </div>
+            <div class="card">
+                <h3> Бонусная программа «РЖД Бонус»</h3>
+                <p>Превратите поездки в баллы, а баллы — в новые билеты. Бесплатно путешествовать проще, чем кажется.</p>
+                <a href="https://www.rzd.ru/ru/9269/page/2452802?id=315617" class="card-button" target="_blank">Подробнее →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- РАЗДЕЛ "КОНТАКТЫ" -->
+    <section id="contacts" class="contacts">
+        <h2>Свяжитесь с нами</h2>
+        <p> Телефон: 8-800-775-00-00</p>
+        <p> Email: info@rzd.ru</p>
+        <p> Адрес: Вологда, улица Можайского, 17</p>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <p>© 2026 РЖД. Все права защищены.</p>
+    </footer>
+</body>
+</html>
